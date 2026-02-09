@@ -1,0 +1,9 @@
+# Python
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# Large data (keep locally; too large for GitHub)
+FULL_DATASET.csv
