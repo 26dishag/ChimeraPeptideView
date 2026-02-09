@@ -12,7 +12,7 @@
    ```
 3. If GitHub asks for auth, use a personal access token (Settings → Developer settings → Personal access tokens) or SSH.
 
-**Note:** If `FULL_DATASET.csv` is very large (e.g. over 100 MB), GitHub may reject the push. Then add `FULL_DATASET.csv` to `.gitignore`, run `git rm --cached FULL_DATASET.csv`, commit, and push again. Keep the CSV elsewhere (e.g. local backup or cloud storage).
+**Note:** `FULL_DATASET.csv` is in `.gitignore` (too large for GitHub). Keep it only on your machine; the repo has everything else. Reverting to Version A does not touch `FULL_DATASET.csv`.
 
 ---
 
